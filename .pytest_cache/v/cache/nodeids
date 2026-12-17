@@ -1,0 +1,19 @@
+[
+  "tests/integration/test_camera.py::test_device_paths[clear]",
+  "tests/integration/test_camera.py::test_device_paths[drop]",
+  "tests/integration/test_camera.py::test_device_paths[no_device]",
+  "tests/integration/test_camera.py::test_motion_guard",
+  "tests/integration/test_ui.py::test_pages",
+  "tests/integration/test_video.py::test_independent",
+  "tests/scenarios/test_pipeline.py::test_cases",
+  "tests/scenarios/test_pipeline.py::test_metric_exclusion",
+  "tests/scenarios/test_pipeline.py::test_session",
+  "tests/unit/test_core.py::test_braking",
+  "tests/unit/test_core.py::test_db",
+  "tests/unit/test_core.py::test_motion[Acceleration]",
+  "tests/unit/test_core.py::test_motion[Kalman]",
+  "tests/unit/test_core.py::test_motion[Linear]",
+  "tests/unit/test_core.py::test_plane",
+  "tests/unit/test_core.py::test_quality",
+  "tests/unit/test_core.py::test_reason"
+]
