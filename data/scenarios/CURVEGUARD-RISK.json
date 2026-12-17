@@ -1,0 +1,11 @@
+[
+ {"name":"separated lanes","y":100,"expected":"SAFE"},
+ {"name":"late crossing","offset":20,"expected":"WARNING"},
+ {"name":"simultaneous crossing","offset":0,"expected":"CRITICAL"},
+ {"name":"deceleration","brake":2,"offset":0,"expected":"SAFE"},
+ {"name":"heavy approach","type":"truck","offset":0,"expected":"CRITICAL"},
+ {"name":"partial occlusion","blind":true,"y":100,"expected":"UNCERTAIN"},
+ {"name":"camera failure","failure":true,"expected":"UNCERTAIN"},
+ {"name":"poor visibility","dark":true,"y":100,"expected":"UNCERTAIN"},
+ {"name":"lost observation","lost":true,"y":100,"expected":"UNCERTAIN"}
+]

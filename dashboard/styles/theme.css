@@ -1,0 +1,183 @@
+.stApp {
+  background:
+    radial-gradient(ellipse at 82% 0%, rgba(80, 190, 210, 0.1), transparent 35%),
+    linear-gradient(145deg, #f8fafc 0%, #edf3f8 58%, #f5f7fb 100%);
+  color: #17283b;
+}
+
+[data-testid="stAppViewContainer"] > .main {
+  background: transparent;
+}
+
+.block-container {
+  max-width: 1480px;
+  padding-top: 2.7rem;
+  padding-bottom: 3rem;
+}
+
+[data-testid="stHeader"] {
+  background: transparent;
+}
+
+[data-testid="stSidebar"] {
+  background: linear-gradient(165deg, #10243a 0%, #15364a 56%, #154653 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h2,
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stSidebar"] label,
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+  color: #e6f1fa;
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] h2 {
+  letter-spacing: -0.045em;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+  gap: 7px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 8px 10px;
+  transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(255, 255, 255, 0.12);
+  transform: translateX(2px);
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {
+  background: rgba(81, 219, 197, 0.15);
+  border-color: rgba(81, 219, 197, 0.34);
+}
+
+h1,
+h2,
+h3 {
+  color: #13283d;
+  letter-spacing: -0.045em;
+}
+
+h1 {
+  font-size: clamp(2rem, 3vw, 2.7rem) !important;
+  font-weight: 720 !important;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 0.4rem;
+  padding: 6px 11px;
+  border: 1px solid #bce7e2;
+  border-radius: 999px;
+  background: rgba(220, 248, 243, 0.78);
+  color: #087c78;
+  font: 700 11px/1.2 sans-serif;
+  letter-spacing: 0.13em;
+}
+
+[data-testid="stMetric"] {
+  position: relative;
+  overflow: hidden;
+  min-height: 108px;
+  padding: 17px 16px 17px 20px;
+  border: 1px solid #e1e9f0;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #fff 0%, #f7fafc 100%);
+  box-shadow: 0 7px 22px rgba(27, 55, 78, 0.055);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+[data-testid="stMetric"]::before {
+  position: absolute;
+  top: 16px;
+  bottom: 16px;
+  left: 0;
+  width: 3px;
+  border-radius: 0 4px 4px 0;
+  background: linear-gradient(180deg, #078d8b, #70c9d0);
+  content: "";
+}
+
+[data-testid="stMetric"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(27, 55, 78, 0.1);
+}
+
+[data-testid="stMetricLabel"] {
+  color: #61758a;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+[data-testid="stMetricValue"] {
+  color: #17364b;
+  font-size: 1.3rem;
+  font-weight: 750;
+  letter-spacing: -0.04em;
+}
+
+[data-testid="stMetric"]:has([data-testid="stMetricValue"][title="CRITICAL"]) {
+  border-color: #f2c6c2;
+  background: linear-gradient(145deg, #fff 0%, #fff5f3 100%);
+}
+
+[data-testid="stMetricValue"][title="CRITICAL"] {
+  color: #c83d42;
+}
+
+[data-testid="stMetricValue"][title="WARNING"] {
+  color: #ad6800;
+}
+
+[data-testid="stImage"] img {
+  border: 1px solid rgba(28, 54, 75, 0.12);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(25, 48, 69, 0.12);
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+  border-color: #dfe8ef !important;
+  border-radius: 16px !important;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 7px 22px rgba(27, 55, 78, 0.045);
+}
+
+.stButton > button,
+[data-testid="stDownloadButton"] > button {
+  min-height: 42px;
+  border-radius: 11px;
+  font-weight: 650;
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.stButton > button:hover,
+[data-testid="stDownloadButton"] > button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 7px 16px rgba(16, 113, 121, 0.13);
+}
+
+[data-testid="stTextInput"] input,
+[data-testid="stNumberInput"] input,
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+  border-radius: 10px;
+}
+
+[data-testid="stProgressBar"] > div > div {
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

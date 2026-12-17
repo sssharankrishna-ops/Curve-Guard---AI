@@ -1,0 +1,291 @@
+{
+  "source": "Intel sample-videos/car-detection.mp4",
+  "sha256": "d31e0ebf194cc16e50eea784e7c3b0b1bb7976a4fb9b3fec26cb92a6704cca34",
+  "platform": "Linux",
+  "device": "cpu",
+  "model": "yolo11n.pt",
+  "resolution": 480,
+  "confidence": 0.32,
+  "frames": 377,
+  "seconds": 55.49322283499987,
+  "processing_fps": 6.793622369364789,
+  "annotated_frames": 38,
+  "truth_boxes": 17,
+  "predicted_boxes": 0,
+  "matched": 0,
+  "precision": null,
+  "recall": 0.0,
+  "consistent_links": 0,
+  "matched_links": 0,
+  "id_consistency": null,
+  "forecast_coordinate_mae_px": null,
+  "forecast_comparisons": 0,
+  "detail": [
+    {
+      "frame": 0,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 10,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 20,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 30,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 40,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 50,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 60,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 70,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 80,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 90,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 100,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 110,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 120,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 130,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 140,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 150,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 160,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 170,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 180,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 190,
+      "status": "UNCERTAIN",
+      "truth": 2,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 200,
+      "status": "UNCERTAIN",
+      "truth": 2,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 210,
+      "status": "UNCERTAIN",
+      "truth": 2,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 220,
+      "status": "UNCERTAIN",
+      "truth": 2,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 230,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 240,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 250,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 260,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 270,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 280,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 290,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 300,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 310,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 320,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 330,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 340,
+      "status": "UNCERTAIN",
+      "truth": 1,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 350,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 360,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    },
+    {
+      "frame": 370,
+      "status": "UNCERTAIN",
+      "truth": 0,
+      "predicted": 0,
+      "matches": {}
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "source": "Udacity CarND-Vehicle-Detection/test_video.mp4",
+  "sha256": "6d809d2bc58d837b2a7c53e6da5c75f4476dac64370c0adc245107b592853aa8",
+  "platform": "Linux",
+  "device": "cpu",
+  "model": "yolo11n.pt",
+  "resolution": 480,
+  "confidence": 0.32,
+  "frames": 38,
+  "seconds": 6.29571498700011,
+  "processing_fps": 6.035851381211729,
+  "annotated_frames": 6,
+  "truth_boxes": 12,
+  "predicted_boxes": 12,
+  "matched": 12,
+  "precision": 1.0,
+  "recall": 1.0,
+  "consistent_links": 10,
+  "matched_links": 10,
+  "id_consistency": 1.0,
+  "forecast_coordinate_mae_px": 10.587060338460015,
+  "forecast_comparisons": 22,
+  "detail": [
+    {
+      "frame": 0,
+      "status": "UNCERTAIN",
+      "truth": 2,
+      "predicted": 2,
+      "matches": {
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "frame": 7,
+      "status": "SAFE",
+      "truth": 2,
+      "predicted": 2,
+      "matches": {
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "frame": 14,
+      "status": "SAFE",
+      "truth": 2,
+      "predicted": 2,
+      "matches": {
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "frame": 21,
+      "status": "SAFE",
+      "truth": 2,
+      "predicted": 2,
+      "matches": {
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "frame": 28,
+      "status": "SAFE",
+      "truth": 2,
+      "predicted": 2,
+      "matches": {
+        "1": 2,
+        "2": 1
+      }
+    },
+    {
+      "frame": 37,
+      "status": "SAFE",
+      "truth": 2,
+      "predicted": 2,
+      "matches": {
+        "1": 2,
+        "2": 1
+      }
+    }
+  ]
+}

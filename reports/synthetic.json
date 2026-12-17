@@ -1,0 +1,52 @@
+{
+  "source": "Synthetic mathematical fixtures",
+  "cases": {
+    "separated lanes": [
+      "SAFE",
+      "SAFE"
+    ],
+    "late crossing": [
+      "WARNING",
+      "WARNING"
+    ],
+    "simultaneous crossing": [
+      "CRITICAL",
+      "CRITICAL"
+    ],
+    "deceleration": [
+      "SAFE",
+      "SAFE"
+    ],
+    "heavy approach": [
+      "CRITICAL",
+      "CRITICAL"
+    ],
+    "partial occlusion": [
+      "UNCERTAIN",
+      "UNCERTAIN"
+    ],
+    "camera failure": [
+      "UNCERTAIN",
+      "UNCERTAIN"
+    ],
+    "poor visibility": [
+      "UNCERTAIN",
+      "UNCERTAIN"
+    ],
+    "lost observation": [
+      "UNCERTAIN",
+      "UNCERTAIN"
+    ]
+  },
+  "classification": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_alarm_frames": 0,
+    "exact": 1.0
+  },
+  "coordinate_mae_px": 9.388045896230324e-13,
+  "eta_mae_seconds": 0.0,
+  "matched_etas": 11,
+  "cases_per_second": 460.3201710913706
+}
